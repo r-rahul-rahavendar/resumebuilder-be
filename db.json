@@ -1,0 +1,108 @@
+{
+  "resumedata": [
+    {
+      "fullName": "RAHUL",
+      "location": "kazhakuttom",
+      "jobTitle": "Data Scientist",
+      "email": "mail",
+      "contactNum": "9845305630",
+      "linkedIn": "linkedin ",
+      "github": "github",
+      "degree": "btech",
+      "college": "sct",
+      "yop": "2024",
+      "summary": "Data scientist with expertise in machine learning, statistical analysis, and predictive modeling. Skilled in transforming large datasets into actionable insights.",
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "Statistics",
+        "Data Visualization",
+        "Pandas",
+        "NumPy",
+        "Deep Learning",
+        "Model Evaluation",
+        "Data Wrangling",
+        "SQL"
+      ],
+      "id": 1
+    },
+    {
+      "fullName": "fauyvcf",
+      "location": "kausvbu",
+      "jobTitle": "Graphic Designer",
+      "email": "jkdak",
+      "contactNum": "35",
+      "linkedIn": "kjsd ",
+      "github": "adlkv",
+      "degree": "lkjdav",
+      "college": "adlkjv",
+      "yop": "623evlikjuhcvb",
+      "summary": "Creative graphic designer with exm pertise in visual communication, branding, and digital design. Skilled in using modern design tools to create compelling visual content.",
+      "skills": [
+        "Adobe Photoshop",
+        "Adobe Illustrator",
+        "Typography",
+        "Brand Identity Design",
+        "Layout Design",
+        "Color Theory",
+        "Creative Thinking",
+        "Visual Communication",
+        "Logo Design",
+        "Image Editing"
+      ],
+      "id": 2
+    },
+    {
+      "fullName": "111",
+      "location": "bcckj",
+      "jobTitle": "Machine Learning Engineer",
+      "email": "555",
+      "contactNum": "63",
+      "linkedIn": "66",
+      "github": "6161",
+      "degree": "0000",
+      "college": "000",
+      "yop": "303",
+      "summary": "Machine learning engineer experienced in developing, training, and deploying machine learning models. Skilled in data preprocessing, model evaluation, and AI-driven solution development.",
+      "skills": [
+        "Python",
+        "TensorFlow",
+        "PyTorch",
+        "Scikit-learn",
+        "Deep Learning",
+        "Data Preprocessing",
+        "Model Deployment",
+        "Natural Language Processing",
+        "Computer Vision",
+        "MLOps"
+      ],
+      "id": 3
+    },
+    {
+      "fullName": "111",
+      "location": "bcckj",
+      "jobTitle": "Machine Learning Engineer",
+      "email": "555",
+      "contactNum": "63",
+      "linkedIn": "66",
+      "github": "6161",
+      "degree": "0000",
+      "college": "000",
+      "yop": "303",
+      "summary": "Machine learning engineer experienced in developing, training, and deploying machine learning models. Skilled in data preprocessing, model evaluation, and AI-driven solution development.",
+      "skills": [
+        "Python",
+        "TensorFlow",
+        "PyTorch",
+        "Scikit-learn",
+        "Deep Learning",
+        "Data Preprocessing",
+        "Model Deployment",
+        "Natural Language Processing",
+        "Computer Vision",
+        "MLOps"
+      ],
+      "id": 4
+    }
+  ]
+}
